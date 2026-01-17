@@ -3,11 +3,12 @@ package main
 import (
 	"context"
 	"fmt"
-	"github.com/MatthewJamesBoyle/whattowearbot/weather"
-	"github.com/go-telegram-bot-api/telegram-bot-api"
 	"log"
 	"os"
+
+	"github.com/MatthewJamesBoyle/whattowearbot/weather"
 	"github.com/aws/aws-lambda-go/lambda"
+	tgbotapi "github.com/go-telegram-bot-api/telegram-bot-api/v5"
 )
 
 var users = []weather.User{
